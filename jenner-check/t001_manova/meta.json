@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_manova",
+  "source_file": "Code/9705_Project_MANOVA.sas",
+  "source_blob_sha": "aad46f19f15bdaa840716bb9d9310347eae99558",
+  "source_commit": "bf9d88a78bad4a57e1a3f5533f4079e0454dc2be",
+  "notes": "Fully self-contained script with inline DATALINES (149 lines, LA/MS parish groups) comparing life expectancy and median income by state (and by state*population-density group) via two PROC GLM/MANOVA calls. No edits to the script's logic; copied byte-identical from the repo. Unlicensed Jenner mode caps input at 100 observations, so the second group's row count is reduced relative to the original 146-observation run, but both PROC GLM/MANOVA calls exercise the same real logic against real repo data."
+}

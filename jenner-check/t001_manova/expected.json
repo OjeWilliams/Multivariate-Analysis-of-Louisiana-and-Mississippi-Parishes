@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T01:35:30.624424Z",
+  "_captured_run_id": "r_bb5cb16230e74d78a8f9c7b8a15be167",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 146 rows from DATALINES.",
+    "NOTE: PROC GLM data=lamsdata",
+    "NOTE: PROC GLM ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,101 @@
+      The GLM Procedure      
+   Class Level Information   
+
+Class        Levels  Values  
+---------  --------  --------
+state_num         2  1 2     
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+                            The GLM Procedure                             
+                       Dependent Variable: lifeexp                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        32.15835     32.15835      9.24    0.0030
+Error                  98       341.06165      3.48022                    
+Corrected Total        99       373.22000                                 
+
+R-Square  Coeff Var  Root MSE  lifeexp Mean
+--------  ---------  --------  ------------
+0.086165    2.49004  1.865535     74.920000
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+state_num         1   32.15835     32.15835      9.24    0.0030
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+state_num         1     32.15835     32.15835      9.24    0.0030
+
+                        Dependent Variable: medinc                         
+
+Source           DF    Sum of Squares       Mean Square   F Value    Pr > F
+---------  --------  ----------------  ----------------  --------  --------
+state_num         1  1152124986.13444  1152124986.13444     15.30    0.0002
+Error            98  7377431941.30556    75279917.76842                    
+
+MANOVA Test Criteria and F Approximations for the Hypothesis of No Overall state_num Effect
+
+Statistic                  Value   F Value    Num DF    Den DF    Pr > F
+----------------------  --------  --------  --------  --------  --------
+Wilks' Lambda           0.863243      7.68         2        97    0.0008
+Pillai's Trace          0.136757      7.68         2        97    0.0008
+Hotelling-Lawley Trace  0.158422      7.68         2        97    0.0008
+Roy's Greatest Root     0.158422      7.68         2        97    0.0008
+
+      The GLM Procedure      
+   Class Level Information   
+
+Class        Levels  Values  
+---------  --------  --------
+state_num         2  1 2     
+pop               2  GT LT   
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+                            The GLM Procedure                             
+                       Dependent Variable: lifeexp                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        67.59011     22.53004      7.08    0.0002
+Error                  96       305.62989      3.18364                    
+Corrected Total        99       373.22000                                 
+
+R-Square  Coeff Var  Root MSE  lifeexp Mean
+--------  ---------  --------  ------------
+0.181100    2.38158  1.784277     74.920000
+
+Source               DF  Type I SS  Mean Square   F Value    Pr > F
+-------------  --------  ---------  -----------  --------  --------
+state_num             1   32.15835     32.15835     10.10    0.0020
+pop                   1   34.65185     34.65185     10.88    0.0014
+state_num:pop         1    0.77991      0.77991      0.24    0.6218
+
+Source               DF  Type III SS  Mean Square   F Value    Pr > F
+-------------  --------  -----------  -----------  --------  --------
+state_num             1      7.20924      7.20924      2.26    0.1357
+pop                   1     30.42174     30.42174      9.56    0.0026
+state_num:pop         1      0.77991      0.77991      0.24    0.6218
+
+                          Dependent Variable: medinc                          
+
+Source               DF    Sum of Squares      Mean Square   F Value    Pr > F
+-------------  --------  ----------------  ---------------  --------  --------
+state_num             1    24180633.81349   24180633.81349      0.39    0.5337
+pop                   1   860750358.03572  860750358.03572     13.89    0.0003
+state_num*pop         1    37628277.94131   37628277.94131      0.61    0.4378
+Error                96  5950775483.68304   61987244.62170                    
+
+MANOVA Test Criteria and F Approximations for the Hypothesis of No Overall _all_ Effect
+
+Statistic                  Value   F Value    Num DF    Den DF    Pr > F
+----------------------  --------  --------  --------  --------  --------
+Wilks' Lambda           0.835821      9.33         2        95    0.0002
+Pillai's Trace          0.164179      9.33         2        95    0.0002
+Hotelling-Lawley Trace  0.196428      9.33         2        95    0.0002
+Roy's Greatest Root     0.196428      9.33         2        95    0.0002
+

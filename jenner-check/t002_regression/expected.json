@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T01:38:10.899794+00:00",
+  "_captured_run_id": "r_7f00375349c04884a5b7c8a7dc5cd505",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 30 rows from DATALINES.",
+    "NOTE: PROC SGSCATTER data=REGRESSION",
+    "NOTE: PROC REG data=regression",
+    "NOTE: PROC REG: processed 2 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

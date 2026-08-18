@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_regression",
+  "source_file": "Code/MVarRegression.sas",
+  "source_blob_sha": "721b4cc19ee1e166133bd76e0ed95b995e2d60b0",
+  "source_commit": "bf9d88a78bad4a57e1a3f5533f4079e0454dc2be",
+  "notes": "PROC SGSCATTER + PROC CORR (x2) + PROC REG with MTEST multivariate partial tests, kept exactly as authored. Original DATA step used LIBNAME REGPROJ pointing at a SAS Studio local path and SET a patrick.sas7bdat not present in the repo; substituted with a self-contained DATALINES block sampling 30 of the 146 rows (15 LA + 15 MS parishes) from the repo's own Data/Pt_new.csv, which carries the exact same parish-level variables (Life_Expectancy, Population_Under_18, Population_African_American, Child_Poverty_Rate, Food_Insecure_Rate, Uninsured_Adults_Prev, Physically_Inactive_Rate, Excessive_Drinking_Rate, Teen_Birth_Rate, etc.) the script's VAR/MODEL statements reference. All PROC statements, options, and MTEST partial-test labels are untouched."
+}
